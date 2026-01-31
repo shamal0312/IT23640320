@@ -1,0 +1,177 @@
+[
+  {
+    "id": "Pos_Fun_0001",
+    "input": "mama heta udheema gedhara yanavaa.",
+    "expected": "මම හෙට උදේම ගෙදර යනවා."
+  },
+  {
+    "id": "Pos_Fun_0002",
+    "input": "rashmini inne rathmalaanedha?",
+    "expected": "රශ්මිනි ඉන්නේ රත්මලානෙද?"
+  },
+  {
+    "id": "Pos_Fun_0003",
+    "input": "mata iiyee lectures yanna baeriunaa",
+    "expected": "මට ඊයේ lectures යන්න බැරිඋනා"
+  },
+  {
+    "id": "Pos_Fun_0004",
+    "input": "mama udhee 6.00 ta nagitalaa, tea biilaa, campus yanna laesthi unaa. bus ekee godak senaga hitiya nisaa mama taxi ekak dhaagena giyaa.",
+    "expected": "මම උදේ 6.00 ට නගිටලා, tea බීලා, campus යන්න ලැස්ති උනා. bus එකේ ගොඩක් සෙනග හිටිය නිසා මම taxi එකක් දාගෙන ගියා."
+  },
+  {
+    "id": "Neg_Fun_0005",
+    "input": "oya keawada",
+    "expected": "ඔයා කෑවද?"
+  },
+  {
+    "id": "Pos_Fun_0006",
+    "input": "mama mee degree eka ivara velaa masters karanna vena ratakata yanavaa.",
+    "expected": "මම මේ degree එක ඉවර වෙලා masters කරන්න වෙන රටකට යනවා."
+  },
+  {
+    "id": "Pos_Fun_0007",
+    "input": "mama IT field ekata join venna hithuve mokadha software jobs godak thiyenava kiyalaa mama ahala thibbaa. mama dhaen HTML, CSS, Java Script igena gannavaa, namuth samahara coding concepts mata theerum ganna amaaruyi. mama YouTube tutorials balalaa practice karanavaa, eth progress eka slow. eeth mama uparima try karanva kohoma hari meeka goda dhaaganna. mama dhannavaa mata meeka karanna puluvan kiyalaa.",
+    "expected": "මම IT field එකට join වෙන්න හිතුවෙ මොකද software jobs ගොඩක් තියෙනව කියලා මම අහල තිබ්බා. මම දැන් HTML, CSS, Java Script ඉගෙන ගන්නවා, නමුත් සමහර coding concepts මට තේරුම් ගන්න අමාරුයි. මම YouTube tutorials බලලා practice කරනවා, එත් progress එක slow. ඒත් මම උපරිම try කරන්ව කොහොම හරි මේක ගොඩ දාගන්න. මම දන්නවා මට මේක කරන්න පුලුවන් කියලා."
+  },
+  {
+    "id": "Pos_Fun_0008",
+    "input": "mata kanna baeriunaa",
+    "expected": "මට කන්න බැරිඋනා"
+  },
+  {
+    "id": "Pos_Fun_0009",
+    "input": "minurita internship eekak hambuna nisaa, eya lectures valata enne weekends vala.",
+    "expected": "මිනුරිට internship ඒකක් හම්බුන නිසා, එය lectures වලට එන්නෙ weekends වල."
+  },
+  {
+    "id": "Pos_Fun_0010",
+    "input": "adha mama kalinma nagitalaa magee kaamare poddak sudhdha karalaa passe kadee  gihin badu tikak gaththaa, mokadha magee birthday eka laga nisaa mama party ekak dhaanavaa. badu aragena  gedhara enakota magadhi yaaluvek hambunaa eyath ekka tikak kathaa karalaa. passe mama gedhara avillaa music ahagena podi rest ekak gaththaa. havasa family ekee  kattiya ekata  tea biilaa TV eeke movie ekaka baluvaa. rae api okkoma ekka dinner aragena. dhavasa ivara karaa.",
+    "expected": "අද මම කලින්ම නගිටලා මගේ කාමරෙ පොඩ්ඩක් සුද්ද කරලා පස්සෙ කඩේ  ගිහින් බඩු ටිකක් ගත්තා, මොකද මගේ birthday එක ලග නිසා මම party එකක් දානවා. බඩු අරගෙන  ගෙදර එනකොට මගදි යාලුවෙක් හම්බුනා එයත් එක්ක ටිකක් කතා කරලා. පස්සෙ මම ගෙදර අවිල්ලා music අහගෙන පොඩි rest එකක් ගත්තා. හවස family එකේ  කට්ටිය එකට  tea බීලා TV ඒකෙ movie එකක බලුවා. රැ අපි ඔක්කොම එක්ක dinner අරගෙන. දවස ඉවර කරා."
+  },
+  {
+    "id": "Pos_Fun_0011",
+    "input": "mata adha lecture eka theerunee naee.",
+    "expected": "මට අද lecture එක තේරුනේ නෑ."
+  },
+  {
+    "id": "Neg_Fun_0012",
+    "input": "apee maamaa nethi vunaa.",
+    "expected": "අපේ මාමා නැති වුනා."
+  },
+  {
+    "id": "Pos_Fun_0013",
+    "input": "mama iiyee gym gihin gedhara edhdhi rupiyal 5000 naethi vunaa.",
+    "expected": "මම ඊයේ gym ගිහින් ගෙදර එද්දි රුපියල් 5000 නැති වුනා."
+  },
+  {
+    "id": "Pos_Fun_0014",
+    "input": "mama India giyaa volunteer program ekakata AIESEC eken. India inna dhavasvala mama aluth culture, food gaena igena gaththaa. daily activities valata participate karalaa, community service karaa, saha workshops valata attend kalaa. mama hithanne mee experience eka  magee life ekata godak vatinavaa. mokadha mama  aluth deyak igena gaththaa saha international friends ekka friendly relationship hadhaanna puluvan vunaa.indhiyavee rae avidhapuvaa, local market balalaa, street food taste karalaa. hodhata enjoy karaa.",
+    "expected": "මම India ගියා volunteer program එකකට AIESEC එකෙන්. India ඉන්න දවස්වල මම අලුත් culture, food ගැන ඉගෙන ගත්තා. daily activities වලට participate කරලා, community service කරා, සහ workshops වලට attend කලා. මම හිතන්නෙ මේ experience එක  මගේ life එකට ගොඩක් වටිනවා. මොකද මම  අලුත් ඩෙයක් ඉගෙන ගත්තා සහ international friends එක්ක friendly relationship හදාන්න පුලුවන් වුනා.ඉන්දියවේ රැ අවිදපුවා, local market බලලා, street food taste කරලා. හොදට enjoy කරා."
+  },
+  {
+    "id": "Neg_Fun_0015",
+    "input": "magee mallita asaniiipa vuna nisaa, mama mee dhavas tikee padam karee nae.",
+    "expected": "මගේ මල්ලිට අසනීප වුන නිසා, මම මේ දවස් ටිකේ පඩම් කරේ නැ."
+  },
+  {
+    "id": "Pos_Fun_0016",
+    "input": "thaaththaa stock market ekata laksha 300,000 invest karalaa, invest karapu company eka bQQkoloth velaa thaaththaata ee salli naethi unaa.",
+    "expected": "තාත්තා stock market එකට ලක්ශ 300,000 invest කරලා, invest කරපු company එක බංකොලොත් වෙලා තාත්තාට ඒ සල්ලි නැති උනා."
+  },
+  {
+    "id": "Neg_Fun_0017",
+    "input": "oyage akuru lassani.",
+    "expected": "ඔයාගෙ අකුරු ලස්සනයි."
+  },
+  {
+    "id": "Pos_Fun_0018",
+    "input": "magee free time ekata mama vaedipurama karanna kaemathi music ahanna, poth kiyavanna, beach ekee sunset balana eka. mee dheeval karanakota magee hithata maara nidhahasak dhaenenavaa.",
+    "expected": "මගේ free time එකට මම වැඩිපුරම කරන්න කැමති music අහන්න, පොත් කියවන්න, beach එකේ sunset බලන එක. මේ දේවල් කරනකොට මගේ හිතට මාර නිදහසක් දැනෙනවා."
+  },
+  {
+    "id": "Neg_Fun_0019",
+    "input": "mee keama rasa naee.",
+    "expected": "මේ කෑම රස නෑ."
+  },
+  {
+    "id": "Pos_Fun_0020",
+    "input": " university workload hari stressful. assignments godak thiyanavaa, ITPM project, lab work , lectures ekka balance karanna amaruyi. 3rd year nisaa internship ekak hoyagannath thiyanavaa. okkoma gaena hithadhdhi stress vagee. mama haema ekakma kohomahari balance karagannavaa. deadlines valata kalin mata thiyana assignments okkoma mama kohoma hari submit karalaa game ekak gahanavaa.",
+    "expected": "university workload හරි stressful. assignments ගොඩක් තියනවා, ITPM project, lab work , lectures එක්ක balance කරන්න අමරුයි. 3rd year නිසා internship එකක් හොයගන්නත් තියනවා. ඔක්කොම ගැන හිතද්දි stress වගේ. මම හැම එකක්ම කොහොමහරි balance කරගන්නවා. deadlines වලට කලින් මට තියන assignments ඔක්කොම මම කොහොම හරි submit කරලා game එකක් ගහනවා."
+  },
+  {
+    "id": "Pos_Fun_0021",
+    "input": "oyaata sahoodhara sahoodhariyoo innavadha?",
+    "expected": "ඔයාට සහෝදර සහෝදරියෝ ඉන්නවද?"
+  },
+  {
+    "id": "Pos_Fun_0022",
+    "input": "dhura idhan campus ena nisaa bodimaka natharavelaa inna nisaa magee samaharak yaaluvanta hariyata kanna bonna nae.",
+    "expected": "දුර ඉදන් campus එන නිසා බොඩිමක නතරවෙලා ඉන්න නිසා මගේ සමහරක් යාලුවන්ට හරියට කන්න බොන්න නැ."
+  },
+  {
+    "id": "Neg_Fun_0023",
+    "input": "melani lassanata dance karanvaa.",
+    "expected": "මෙලනි ලස්සනට dance කරනවා."
+  },
+  {
+    "id": "Neg_Fun_0024",
+    "input": "mage asama kema kottu",
+    "expected": "මගේ ආසම කෑම කොත්තු."
+  },
+  {
+    "id": "Neg_Fun_0025",
+    "input": "heta havasata mata party ekak thiyanava, ekta yanna mata oyage kalu pata shoes eka denna puluvandh?",
+    "expected": "හෙට හවසට මට party එකක් තියනවා, ඒකට යන්න මට ඔයාගෙ කලු පාට shoes එක දෙන්න පුලුවන්ද?"
+  },
+  {
+    "id": "Pos_Fun_0026",
+    "input": "mama indhiyaa yanakota katuunaayaka airport ekata udhee 5:00 vedhdhi giyaa...",
+    "expected": "මම ඉන්දියා යනකොට කටූනායක airport එකට උදේ 5:00 වෙද්දි ගියා..."
+  },
+  {
+    "id": "Pos_Fun_0027",
+    "input": "mama havasata SLIIT ekee mal paare aevidhinna maara aasayi.",
+    "expected": "මම හවසට SLIIT එකේ මල් පාරෙ ඇවිදින්න මාර ආසයි."
+  },
+  {
+    "id": "Pos_Fun_0028",
+    "input": "mama igena gaththa palaveni programming language eka C.",
+    "expected": "මම ඉගෙන ගත්ත පලවෙනි programming language එක C."
+  },
+  {
+    "id": "Neg_Fun_0029",
+    "input": "DARAZ eken mage order ekak avilla athi eka oyata ganna puluvandha?",
+    "expected": "DARAZ එකෙන් මගේ order එකක් අවිල්ලා ඇති ඒක ඔයාට ගන්න පුලුවන්ද?"
+  },
+  {
+    "id": "Pos_Fun_0030",
+    "input": "eekaa maha ba#%@ vaedak karee.",
+    "expected": "ඒකා මහ බ#%@ වැඩක් කරේ."
+  },
+  {
+    "id": "Neg_Fun_0031",
+    "input": "apoo! mama kivvaa ooka kranna epa kiayala ubata...",
+    "expected": "අපෝ! මම කිව්වා ඕක කරන්න එපා කියලා උබට..."
+  },
+  {
+    "id": "Pos_FunI_0032",
+    "input": "dhaen lQQkaavee haemathaenama BYD cars.",
+    "expected": "දැන් ලංකාවේ හැමතැනම BYD cars"
+  },
+  {
+    "id": "Pos_FunI_0033",
+    "input": "mama iiyee rae hiinayak dheakalaa. bayavuNaa!",
+    "expected": "මම ඊයේ රැ හීනයක් දේකලා. බයවුණා!"
+  },
+  {
+    "id": "Pos_FunI_0034",
+    "input": "mee ITPM project eka karana eka hithuva tharam leesi nae...",
+    "expected": "මේ ITPM project එක කරන එක හිතුව තරම් ලේසි නැ..."
+  },
+  {
+    "id": "Pos_UI_0035",
+    "input": "mama gedhara yanavaa.",
+    "expected": "මම ගෙදර යනවා."
+  }
+]
